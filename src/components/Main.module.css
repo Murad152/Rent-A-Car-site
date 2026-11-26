@@ -1,0 +1,43 @@
+.Main{
+    margin-top: 96px;
+    margin-left: 120.4px;
+    margin-right: 120.4px;
+    padding: 0px 32px;
+    display: flex;
+    gap: 20px;
+}
+.LeftSection{
+    flex: 6;
+}
+.RightSection{
+    flex: 6;
+}
+.RightSection img{
+    width: 600px;
+    height: 600px;
+}
+.MainParaqraf1{
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #859b3d;
+}
+.MainTitle{
+    color: black;
+    font-weight: bold;
+    margin-top: 16px;
+    max-width: 608px;
+    max-height: 212px;
+    font-size: 70px;
+    flex-wrap: wrap;
+}
+.MainParaqraf2{
+    color: gray;
+    max-width: 480px;
+    max-height: 118px;
+    margin-top: 24px;
+    font-size: 18px;
+    flex-wrap: wrap;
+    line-height: 1.6;
+}

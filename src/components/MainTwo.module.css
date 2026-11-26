@@ -1,0 +1,53 @@
+.featuressection {
+  padding: 60px 20px;
+}
+
+.featurescontainer {
+  max-width: 1140px;
+  margin: 0 auto;
+  border-top: 1px solid #e6e8e6;
+}
+
+.featuresgrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 64px;
+}
+
+.featureitem {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 36px 0;
+  border-bottom: 1px solid #e6e8e6;
+}
+
+.featurenumber {
+  font-size: 28px;
+  font-weight: 700;
+  color: #a3c639;
+  line-height: 1;
+  flex-shrink: 0;
+  margin-top: -2px;
+}
+
+.featurecontent {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.featuretitle {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #111827;
+  text-transform: uppercase;
+}
+
+.featuredesc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #5b636a;
+  font-weight: 400;
+}
