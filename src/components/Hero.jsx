@@ -7,6 +7,7 @@ function Hero() {
     <section className={styles.HeroBackgorund}>
       <section className={styles.HeroImg}>
         <img src={backgroundpp} />
+        <div className={styles.backgroundimg}></div>
         <div className={styles['dark-overlay']}></div>
       </section>
       <section className={styles.HeroWrites}>

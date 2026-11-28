@@ -83,3 +83,23 @@
   gap: 16px;
   flex-wrap: wrap;
 }
+@media (max-width: 768px) {
+ .HeroImg img{
+  display: none;
+ }
+ .HeroWrites{
+  width: 362px;
+  height: 301px;
+ }
+ .HeroTitle{
+  font-size: 34.4px;
+  width: 362px;
+  height: 72px;
+  flex-wrap: wrap;
+ }
+ .backgroundimg{
+  background-image: url(../assets/Hero/hero-desktop.avif);
+  background-position: center;
+  min-height: 852px;
+ }
+}
