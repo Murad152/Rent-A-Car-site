@@ -67,20 +67,13 @@
 }
 @media (max-width: 768px) {
  .Filter{
-    max-width: 362px;
-    max-height: 534px;
     display: flex;
     flex-direction: column;
     gap: 12px;
+    width: 100%;
+    max-width: 362px;
+    margin: 0 auto; 
     box-sizing: border-box;
  }
- .FilterParaqraf,
- .FilterCars,
- .FilterName,
- .FilterSelection {
-    width: 100%;
-    box-sizing: border-box;
-    max-width: 100%;
-    min-width: 0;                      
-}
+ 
 }
